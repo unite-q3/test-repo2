@@ -15,19 +15,6 @@
       "updated_at": 1757168868
     },
     {
-      "author": "",
-      "description": "",
-      "download_url": "",
-      "file_size": 37411365,
-      "id": "28746b14197d73945ff3cfb9ed08f7dc",
-      "name": "osp_pak0",
-      "relative_path": "osp/zz-osp-pak0.pk3",
-      "sha256": "8b299e2dea3eedc441de8d46a8056c3eca500dbee9d661e0cd8207b4834bf389",
-      "tags": [],
-      "type": "pk3",
-      "updated_at": 1757169082
-    },
-    {
       "author": "ioquake3",
       "description": "",
       "download_url": "",
@@ -54,19 +41,6 @@
       "tags": [],
       "type": "pk3",
       "updated_at": 1757244365
-    },
-    {
-      "author": "",
-      "description": "",
-      "download_url": "",
-      "file_size": 6,
-      "id": "141b58607bb5fe553ad39d0d21f01cd7",
-      "name": "README",
-      "relative_path": "README.md",
-      "sha256": "90af1b16373ecd6183b986542bfc81dac2fcf5148f9c6bdd7842ee21e65cf750",
-      "tags": [],
-      "type": "pk3",
-      "updated_at": 1757293353
     },
     {
       "author": "",
