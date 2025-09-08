@@ -1,0 +1,90 @@
+{
+  "description": "",
+  "items": [
+    {
+      "author": "",
+      "description": "",
+      "download_url": "",
+      "file_size": 3471449,
+      "id": "bf91e60c7c99cb7fc4f32c4f3f288721",
+      "name": "zz-osp-pak8be",
+      "relative_path": "osp/zz-osp-pak8be.pk3",
+      "sha256": "ebc2f56e4b03633cf57d7107f7ac7394d410309e2c50c6277971fad95a4846b8",
+      "tags": [],
+      "type": "pk3",
+      "updated_at": 1757168868
+    },
+    {
+      "author": "",
+      "description": "",
+      "download_url": "",
+      "file_size": 37411365,
+      "id": "28746b14197d73945ff3cfb9ed08f7dc",
+      "name": "osp_pak0",
+      "relative_path": "osp/zz-osp-pak0.pk3",
+      "sha256": "8b299e2dea3eedc441de8d46a8056c3eca500dbee9d661e0cd8207b4834bf389",
+      "tags": [],
+      "type": "pk3",
+      "updated_at": 1757169082
+    },
+    {
+      "author": "ioquake3",
+      "description": "",
+      "download_url": "",
+      "file_size": 2520388,
+      "id": "123f968c1c5f82c9387d92c9378aa455",
+      "name": "ioquake3",
+      "relative_path": "ioquake3.x86_64.exe",
+      "sha256": "9933e50caceb4d7c3167188e6050fc42af8a8de796493a878dfa0a04aa47c386",
+      "tags": [
+        "v:1.36_GIT_4003a5b-2021-03-17"
+      ],
+      "type": "exe",
+      "updated_at": 1757169343
+    },
+    {
+      "author": "",
+      "description": "",
+      "download_url": "",
+      "file_size": 887986,
+      "id": "8355db9ce4aecdc2be6d861a1b6c920c",
+      "name": "ztn3tourney1",
+      "relative_path": "baseq3/ztn3tourney1.pk3",
+      "sha256": "01aa1c8db8d5be058f7ae3acb50514c723a4859638cbc910f78d906990a04c83",
+      "tags": [],
+      "type": "pk3",
+      "updated_at": 1757244365
+    },
+    {
+      "author": "",
+      "description": "",
+      "download_url": "",
+      "file_size": 6,
+      "id": "141b58607bb5fe553ad39d0d21f01cd7",
+      "name": "README",
+      "relative_path": "README.md",
+      "sha256": "90af1b16373ecd6183b986542bfc81dac2fcf5148f9c6bdd7842ee21e65cf750",
+      "tags": [],
+      "type": "pk3",
+      "updated_at": 1757293353
+    },
+    {
+      "author": "",
+      "description": "",
+      "download_url": "",
+      "file_size": 75992,
+      "id": "2c215b574afda1c69a6342acbd36f93a",
+      "name": "q3arenax",
+      "relative_path": "baseq3/q3arenax.pk3",
+      "sha256": "5d3e59e0168b8ae80c8adad668203b5e9920800ba2b7f5e05a46492312878d8b",
+      "tags": [
+        "type:map",
+        "mod:any"
+      ],
+      "type": "pk3",
+      "updated_at": 1757297567
+    }
+  ],
+  "name": "",
+  "version": "1"
+}

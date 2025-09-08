@@ -1,0 +1,5 @@
+# RepoMan generated .gitignore
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
